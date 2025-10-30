@@ -1,0 +1,92 @@
+# 🧠 Quiz App
+
+An interactive **Quiz Application** built using **Node.js**, **Express.js**, **MongoDB**, and **EJS**.  
+The app allows users to register, log in, take quizzes, and view their scores — with dynamic questions and real-time evaluation.
+
+---
+
+## 🚀 Features
+
+- 👤 **User Authentication** – Register, Login, and Logout system  
+- ❓ **Dynamic Quiz System** – Load questions and options from the database  
+- 🧩 **Instant Score Evaluation** – Get results immediately after submission  
+- 🏆 **Result Page** – Displays user score and correct answers  
+- 📊 **Database Integration** – Store users, questions, and results in MongoDB  
+- 🎨 **Responsive UI** – Built using EJS templates with Bootstrap styling  
+
+---
+
+## 🧰 Tech Stack
+
+**Frontend:**  
+- HTML  
+- CSS  
+- JavaScript  
+- EJS  
+- Bootstrap  
+
+**Backend:**  
+- Node.js  
+- Express.js  
+- Mongoose  
+
+**Database:**  
+- MongoDB (Atlas or Localhost)
+
+---
+
+## 📦 NPM Packages Used
+
+| Package | Description |
+|----------|--------------|
+| **express** | Web framework for building the server and handling routes |
+| **mongoose** | ODM for MongoDB to handle database operations |
+| **dotenv** | Manage environment variables securely |
+| **bcryptjs** | Hash passwords for secure authentication |
+| **express-session** | Manage user sessions |
+| **connect-mongodb-session** | Store sessions inside MongoDB |
+| **body-parser** | Parse request bodies |
+| **ejs** | Template engine for rendering dynamic HTML |
+| **connect-flash** | Show success and error messages |
+| **csurf** | CSRF protection middleware |
+| **morgan** | Logging middleware for debugging |
+
+---
+
+## ⚙️ Installation & Setup
+
+1️⃣ Clone the repository:
+```bash
+git clone https://github.com/M7aamed/Quiz-App.git
+2️⃣ Navigate to the project folder:
+
+
+cd Quiz-App
+3️⃣ Install dependencies:
+bash
+npm install
+
+
+4️⃣ Create a .env file:
+
+env
+MONGO_URI=your_mongodb_connection_string
+PORT=3000
+5️⃣ Run the app:
+
+npm start
+6️⃣ Open your browser and visit:
+http://localhost:3000
+💡 Purpose
+
+
+This project was built as a learning project to understand how to develop a full-stack application with user authentication, data management, and dynamic rendering using Node.js, Express, and MongoDB.
+
+👨‍💻 Developer
+Mohammed Ashraf Mohammed
+💬 Passionate about web development and building full-stack applications.
+📍 Minya, Egypt
+
+⭐ Contribute
+If you like this project, don’t forget to star ⭐ the repository or fork 🍴 it to build your own version!
+
